@@ -1,0 +1,58 @@
+{
+  "6SNJ": {
+    "label": "FUS RRM with U1 RNA",
+    "chain": "A",
+    "url": "https://files.rcsb.org/download/6SNJ.pdb.gz",
+    "pdb_sha256": "c57dd09cc60749cb4712b5d78ab2ba7dcbc36e023d02a710178c0607d6628021",
+    "trace_sha256": "a1a43c0078509dbea456602da61021eab20eeeda525f16db146d2028222ea612"
+  },
+  "2LA6": {
+    "label": "FUS RRM",
+    "chain": "A",
+    "url": "https://files.rcsb.org/download/2LA6.pdb.gz",
+    "pdb_sha256": "4ac5b9e723af512f034c32ada91de674e9d124daf0b70178a4a831d483ba3c9a",
+    "trace_sha256": "69ecc26578a0640e11d3d8e6e5f731891808f3bda6a0484d4a197393d077c123"
+  },
+  "2LCW": {
+    "label": "FUS RRM",
+    "chain": "A",
+    "url": "https://files.rcsb.org/download/2LCW.pdb.gz",
+    "pdb_sha256": "06d3edbfe5028307503d9fd3aef502a052f701a3e817a637c757a5a416308082",
+    "trace_sha256": "0d1cc1f3d04754ce6d36848fdbf7bba1024a486abeb7038042e84deb97810e28"
+  },
+  "6GBM": {
+    "label": "FUS RRM with RNA",
+    "chain": "B",
+    "url": "https://files.rcsb.org/download/6GBM.pdb.gz",
+    "pdb_sha256": "44bdcbdb369bde1667e3a1edb884bcc49b6bd41040b7307687351f880215cfac",
+    "trace_sha256": "3f82328f23293692134ab67d91b565f6c57fb1fd3f47785a8c235ecf2449bd75"
+  },
+  "6G99": {
+    "label": "FUS zinc finger with RNA",
+    "chain": "B",
+    "url": "https://files.rcsb.org/download/6G99.pdb.gz",
+    "pdb_sha256": "d742a55bfd6d83d6fe196db3dc60c5656fae31bf24dee4e3e7546ada60e2420b",
+    "trace_sha256": "175fbdabf8de0598f9caf2b547619dbc79e389b9ce35994cbb6a256259eeeb70"
+  },
+  "4BS2": {
+    "label": "TDP-43 tandem RRMs with RNA",
+    "chain": "A",
+    "url": "https://files.rcsb.org/download/4BS2.pdb.gz",
+    "pdb_sha256": "7c544d11b16ffa3af368de907fb92f4bff411e2fcf8689b19f7c26560f33efa5",
+    "trace_sha256": "9535b542ff59623cda1e40259b108332a64f6f38312d9418a00868af270f1ee4"
+  },
+  "5MPG": {
+    "label": "hnRNPA1 RRM1 with RNA",
+    "chain": "A",
+    "url": "https://files.rcsb.org/download/5MPG.pdb.gz",
+    "pdb_sha256": "2de78d75ce3dcd248c3ef9d421683e24839c4bfeb6fe87cc6f06b02609823390",
+    "trace_sha256": "e1a2111dc9be76ac8359a6a98a867d3bd643033dcca985ae10c7ba6b2473ae57"
+  },
+  "5W3N": {
+    "label": "FUS low-complexity fibril (central chain)",
+    "chain": "E",
+    "url": "https://files.rcsb.org/download/5W3N.pdb.gz",
+    "pdb_sha256": "612bcebbf2ee582260302f41d945988da94ac653e27fba487f0efe4344126877",
+    "trace_sha256": "bcd7d33219ab9ffd33e6aa8622e15f5e525a1760d1fa6f08de85405d99813960"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "PED00493": {
+    "state": "condensed",
+    "url": "https://deposition.proteinensemble.org/v1/entries/PED00493/ensembles/e001/ensemble-pdb",
+    "archive_sha256": "c4b37456e4b00778038c2887d11d82add349e99372e2fff4465427edc0e0233b",
+    "trace_sha256": "b55b190e53f40d1ce0a39a2c0b39e6241424b8b0df1ab746083f58525b361b79",
+    "models": 2102,
+    "source_sum": 0.9838
+  },
+  "PED00494": {
+    "state": "dispersed",
+    "url": "https://deposition.proteinensemble.org/v1/entries/PED00494/ensembles/e001/ensemble-pdb",
+    "archive_sha256": "5ab0c7b1183758516f420289601a3f104ab2a6f0bf5fed065f492f1f49927a23",
+    "trace_sha256": "8944f69f050c9c4a7b60f7b77db6b6d92d07efe1c88ce14f397e1424201d8f90",
+    "models": 551,
+    "source_sum": 1.0023
+  },
+  "PED00495": {
+    "state": "denatured",
+    "url": "https://deposition.proteinensemble.org/v1/entries/PED00495/ensembles/e001/ensemble-pdb",
+    "archive_sha256": "f1ba14b338f3c20431a9e0ab965f27d1cbb2c46d183190402dca6bdb649fbb2f",
+    "trace_sha256": "de1512c44c1b7e600b75bd42ec373c7330765dfde8a5f337d48a9be448aab64d",
+    "models": 181,
+    "source_sum": 0.9998
+  }
+}

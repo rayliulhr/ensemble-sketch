@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="530" viewBox="0 0 1060 530" role="img" aria-labelledby="title desc">
+<title id="title">A small display enlarges the apparent difference between FUS ensembles</title>
+<desc id="desc">At three models per condition the gap is 13.03 angstroms. The full reference gives 4.54. Two halves of one condition can also look this far apart.</desc>
+<rect width="1060" height="530" rx="20" fill="#f8fbfc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="46" fill="#112f42" font-size="29" text-anchor="start" font-weight="700">How far apart do two FUS ensembles look?</text>
+<text x="40" y="79" fill="#506777" font-size="18" text-anchor="start" font-weight="400">Mean Wasserstein distance across held-out landmark pairs (Å). Each condition is compressed separately.</text>
+<text x="40" y="133" fill="#112f42" font-size="21" text-anchor="start" font-weight="700">A   Condensed versus dispersed</text>
+<text x="588" y="133" fill="#112f42" font-size="21" text-anchor="start" font-weight="700">B   Two halves of one condensed record</text>
+<line x1="75" y1="423.0" x2="400" y2="423.0" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="429.0" fill="#506777" font-size="16" text-anchor="end" font-weight="400">0</text>
+<line x1="75" y1="382.0" x2="400" y2="382.0" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="388.0" fill="#506777" font-size="16" text-anchor="end" font-weight="400">5</text>
+<line x1="75" y1="341.0" x2="400" y2="341.0" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="347.0" fill="#506777" font-size="16" text-anchor="end" font-weight="400">10</text>
+<line x1="75" y1="300.0" x2="400" y2="300.0" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="306.0" fill="#506777" font-size="16" text-anchor="end" font-weight="400">15</text>
+<line x1="75" y1="259.0" x2="400" y2="259.0" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="265.0" fill="#506777" font-size="16" text-anchor="end" font-weight="400">20</text>
+<line x1="75" y1="218.00000000000003" x2="400" y2="218.00000000000003" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="224.00000000000003" fill="#506777" font-size="16" text-anchor="end" font-weight="400">25</text>
+<line x1="75" y1="177.00000000000003" x2="400" y2="177.00000000000003" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="60" y="183.00000000000003" fill="#506777" font-size="16" text-anchor="end" font-weight="400">30</text>
+<text x="85" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">1</text>
+<text x="161" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">3</text>
+<text x="237" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">5</text>
+<text x="313" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">10</text>
+<text x="389" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">20</text>
+<text x="237" y="485" fill="#506777" font-size="17" text-anchor="middle" font-weight="400">Models per condition</text>
+<circle cx="85" cy="209.09976100000003" r="5.5" fill="#ae4e21" stroke="white" stroke-width="1.4"/>
+<line x1="85" y1="209.09976100000003" x2="161" y2="263.481628" stroke="#ae4e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="161" cy="263.481628" r="5.5" fill="#ae4e21" stroke="white" stroke-width="1.4"/>
+<line x1="161" y1="263.481628" x2="237" y2="294.2144654" stroke="#ae4e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="237" cy="294.2144654" r="5.5" fill="#ae4e21" stroke="white" stroke-width="1.4"/>
+<line x1="237" y1="294.2144654" x2="313" y2="322.7691204" stroke="#ae4e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="313" cy="322.7691204" r="5.5" fill="#ae4e21" stroke="white" stroke-width="1.4"/>
+<line x1="313" y1="322.7691204" x2="389" y2="346.743608" stroke="#ae4e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="389" cy="346.743608" r="5.5" fill="#ae4e21" stroke="white" stroke-width="1.4"/>
+<text x="408" y="351.743608" fill="#ae4e21" font-size="16" text-anchor="start" font-weight="400">Random  9.30</text>
+<circle cx="85" cy="307.4477074" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="85" y1="307.4477074" x2="161" y2="316.1155584" stroke="#007d71" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="161" cy="316.1155584" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="161" y1="316.1155584" x2="237" y2="328.8139226" stroke="#007d71" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="237" cy="328.8139226" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="237" y1="328.8139226" x2="313" y2="348.9839874" stroke="#007d71" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="313" cy="348.9839874" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="313" y1="348.9839874" x2="389" y2="364.160982" stroke="#007d71" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="389" cy="364.160982" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<text x="408" y="369.160982" fill="#007d71" font-size="16" text-anchor="start" font-weight="400">Learned  7.18</text>
+<line x1="85" y1="385.7778958" x2="161" y2="385.7778958" stroke="#112f42" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="161" y1="385.7778958" x2="237" y2="385.7778958" stroke="#112f42" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="237" y1="385.7778958" x2="313" y2="385.7778958" stroke="#112f42" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="313" y1="385.7778958" x2="389" y2="385.7778958" stroke="#112f42" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="408" y="390.7778958" fill="#112f42" font-size="16" text-anchor="start" font-weight="400">Full  4.54</text>
+<line x1="612.0" y1="175" x2="612.0" y2="423" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="612.0" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">0</text>
+<line x1="708.0" y1="175" x2="708.0" y2="423" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="708.0" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">4</text>
+<line x1="804.0" y1="175" x2="804.0" y2="423" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="804.0" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">8</text>
+<line x1="900.0" y1="175" x2="900.0" y2="423" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="900.0" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">12</text>
+<line x1="996.0" y1="175" x2="996.0" y2="423" stroke="#d9e4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="996.0" y="450" fill="#506777" font-size="16" text-anchor="middle" font-weight="400">16</text>
+<line x1="660.716592" y1="192" x2="916.0121280000001" y2="192" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="660.716592" cy="192" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="916.0121280000001" cy="192" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="660.755616" y1="215" x2="928.61508" y2="215" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="660.755616" cy="215" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="928.61508" cy="215" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="664.833864" y1="238" x2="927.9946319999999" y2="238" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="664.833864" cy="238" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="927.9946319999999" cy="238" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="659.48484" y1="261" x2="932.693664" y2="261" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="659.48484" cy="261" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="932.693664" cy="261" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="678.7128" y1="284" x2="937.8297359999999" y2="284" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="678.7128" cy="284" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="937.8297359999999" cy="284" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="695.810448" y1="307" x2="905.091936" y2="307" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="695.810448" cy="307" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="905.091936" cy="307" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="661.15116" y1="330" x2="938.182296" y2="330" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="661.15116" cy="330" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="938.182296" cy="330" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="663.189552" y1="353" x2="953.1884640000001" y2="353" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="663.189552" cy="353" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="953.1884640000001" cy="353" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="656.106024" y1="376" x2="950.012376" y2="376" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="656.106024" cy="376" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="950.012376" cy="376" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<line x1="668.973864" y1="399" x2="898.79484" y2="399" stroke="#afc3ca" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="668.973864" cy="399" r="5.5" fill="#112f42" stroke="white" stroke-width="1.4"/>
+<circle cx="898.79484" cy="399" r="5.5" fill="#007d71" stroke="white" stroke-width="1.4"/>
+<text x="666" y="172" fill="#112f42" font-size="16" text-anchor="middle" font-weight="700">Full halves</text>
+<text x="926" y="172" fill="#007d71" font-size="16" text-anchor="middle" font-weight="700">Three per half</text>
+<text x="804" y="485" fill="#506777" font-size="17" text-anchor="middle" font-weight="400">Each row is one random split</text>
+</g></svg>
