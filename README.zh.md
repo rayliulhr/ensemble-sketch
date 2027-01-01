@@ -2,6 +2,8 @@
 
 [交互展示](https://hongruiliu.org/ai-zh.html#ensemble-sketch) · [English](README.md) · [方法](METHODS.md) · [数据来源](SOURCES.md)
 
+**[在 Hugging Face 上试一试](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=ensemble-sketch)**　改变每组展示的 FUS 构象数量，看看两组之间的差异会被放大多少。
+
 我研究 DNA 损伤后，聚 ADP 核糖（PAR）如何帮助 FUS 聚集。看无序蛋白的结构图时，我常想，如果每种状态只挑几张最有代表性的构象，两组看上去有多不同，会有多少取决于选了哪几张？
 
 我写了一个无监督学习程序，从已有模型中选出少量构象，给每个构象分配展示权重。程序只看链上一部分位置。我把其余位置留出来，比较这些位置之间的距离分布，检验这几张图保留了多少信息。
