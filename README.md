@@ -4,6 +4,8 @@
 
 Hongrui Liu · Protein disorder and structural ensembles
 
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=ensemble-sketch).** Change the number of FUS structures sampled from each condition and compare the gap with the full ensembles.
+
 [Interactive project](https://hongruiliu.org/ai.html#ensemble-sketch) · [中文](README.zh.md) · [Methods](METHODS.md) · [Source records and attribution](SOURCES.md) · [Results](results/)
 
 In the lab I study how poly(ADP-ribose), or PAR, helps FUS gather at sites of DNA damage. A picture of one protein conformation can be compelling. For a disordered chain, I wanted to know how much of the apparent difference between two pictures comes from choosing what to show.
